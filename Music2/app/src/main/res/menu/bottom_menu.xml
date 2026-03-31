@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_trending"
+        android:title="Khám phá"
+        android:icon="@drawable/ic_home"/>
+
+    <item
+        android:id="@+id/nav_favorite"
+        android:title="Yêu thích"
+        android:icon="@drawable/ic_favorite"/>
+
+    <item
+        android:id="@+id/nav_library"
+        android:title="Của Tui"
+        android:icon="@drawable/ic_profile"/>
+
+    <item
+        android:id="@+id/nav_add"
+        android:title="Tạo nhạc"
+        android:icon="@drawable/ic_add"/>
+
+</menu>

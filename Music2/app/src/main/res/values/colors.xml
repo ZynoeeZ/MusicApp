@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#F8F9FA</color>
+    <color name="bg_card">#FFFFFF</color>
+
+    <!-- Primary Colors (Modern Blue) -->
+    <color name="primary">#4E73DF</color>
+    <color name="primary_variant">#224ABE</color>
+
+    <!-- Secondary Colors (Warm Purple/Pink) -->
+    <color name="secondary">#E83E8C</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2D3436</color>
+    <color name="text_secondary">#636E72</color>
+
+    <!-- Status Colors -->
+    <color name="favorite_red">#FF4757</color>
+    <color name="favorite_pink">#FF69B4</color>
+    <color name="premium_gold">#FFD700</color>
+
+    <!-- Legacy / Compatibility -->
+    <color name="spotify_black">#121212</color>
+    <color name="spotify_dark">#1E1E1E</color>
+    <color name="spotify_green">#1DB954</color>
+    <color name="spotify_gray">#B3B3B3</color>
+
+    <!-- ✅ THÊM ĐỂ KHÔNG LỖI -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Colors from SearchActivity Compose Theme -->
+    <color name="BackgroundBlack">#121212</color>
+    <color name="SearchBarBg">#2A2A2A</color>
+    <color name="GrayText">#B3B3B3</color>
+    <color name="BannerGradientStart">#4A148C</color>
+    <color name="BannerGradientEnd">#1976D2</color>
+    <color name="RecognitionIconBg">#33FFFFFF</color>
+    <color name="CyanAccent">#00E5FF</color>
+    <color name="ListBackground">#1E1E1E</color>
+    <color name="GoldNumber">#FFD700</color>
+
+</resources>
